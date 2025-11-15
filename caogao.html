@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>商品金额模块</title>
+    <style>
+        .price-container {
+            width: 248px;
+            /* 容器高度由内容自然撑开，与截图中的48px整体高度匹配 */
+            font-family: SimSun, serif;
+            font-size: 12px;
+            line-height: 18px;
+            /* 行高18px */
+            color: #666666;
+            position: relative;
+        }
+
+        .left-text {
+            float: left;
+            text-align: left;
+        }
+
+        .right-text {
+            float: right;
+            text-align: right;
+            /* 右对齐 */
+        }
+
+        .total-amount {
+            color: #c81623;
+            /* 红色金额 */
+            font-weight: bold;
+        }
+
+        /* 清除浮动 */
+        .price-container::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        /* 辅助线（仅用于展示位置关系，实际使用可删除） */
+        .helper-lines {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: -1;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="price-container">
+        <div class="list118">
+            <!-- 第一行：商品数量和总金额 -->
+            <div>
+                <span class="left-text">1件商品，总商品金：</span>
+                <span class="right-text total-amount">¥5388.00</span>
+            </div>
+
+            <!-- 第二行：返现 -->
+            <div>
+                <span class="left-text">返现：</span>
+                <span class="right-text">-¥0.00</span>
+            </div>
+
+            <!-- 第三行：运费 -->
+            <div>
+                <span class="left-text">运费：</span>
+                <span class="right-text total-amount">¥5388.00</span>
+            </div>
+
+            <!-- 辅助线（仅用于展示位置关系，实际使用可删除） -->
+            <div class="helper-lines">
+                <!-- 这里只是示意，实际不会显示 -->
+                 
+            </div>
+        </div>
+</body>
+
+</html>

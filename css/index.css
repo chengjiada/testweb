@@ -1,0 +1,663 @@
+.main {
+    margin-top: 10px;
+    border: 1px solid #e4e4e4;
+    margin-left: 220px;
+    height: 460px;
+    width: 980px;
+}
+
+.focus {
+    float: left;
+    width: 722px;
+    height: 100%;
+    background: url(../images/图层\ 179.png)no-repeat;
+}
+
+/* 右侧导航栏 */
+.newsflash {
+    float: right;
+    width: 250px;
+    height: 100%;
+}
+
+/* 信息盒子 */
+.news {
+    height: 165px;
+
+}
+
+.news h3 {
+    border-bottom: 1px dashed #e8e8e7;
+    height: 35px;
+    line-height: 35px;
+    padding-left: 15px;
+
+}
+
+.news ul li {
+    margin-left: 15px;
+    line-height: 24px;
+    font-size: 12px;
+}
+
+
+.news ul li span {
+    font-size: 12px;
+    font-weight: 700;
+    margin-right: 5px;
+}
+
+.news h3 span {
+    margin-left: 111px;
+}
+
+/* 服务盒子 */
+.lifeservice {
+    height: 210px;
+    border: 1px solid #e4e4e4;
+    margin-bottom: 5px;
+}
+
+.lifeservice ul li {
+    box-sizing: border-box;
+    float: left;
+    text-align: center;
+    border-bottom: 1px solid #e4e4e4;
+    border-left: 1px solid #e4e4e4;
+    width: 62px;
+    height: 70px;
+    /* background-color: red; */
+}
+
+.lifeservice ul li i {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    margin-top: 12px;
+    background-color: pink;
+    background: url(../images/icons.png) no-repeat -17px -16px;
+}
+
+/* 图片盒子 */
+.bargain {
+    margin-bottom: 5px;
+}
+
+.bargain img {
+    width: 100%;
+    height: 100%;
+}
+
+.recom {
+    height: 163px;
+}
+
+.recom-hd {
+    float: left;
+    width: 206px;
+    height: 163px;
+    background-color: #5c5251;
+}
+
+.recom-hd img {
+    margin-top: 30px;
+    margin-left: 68px;
+}
+
+.recom-hd p {
+    font-size: 18px;
+    color: #ffffff;
+    text-align: center;
+}
+
+.recom-bd {
+    float: left;
+    width: 994px;
+    height: 163px;
+    background-color: #ebebeb;
+}
+
+.recom-bd ul li {
+    position: relative;
+    box-sizing: border-box;
+    float: left;
+    border-left: 1px solid #5c5251;
+    height: 163px;
+    width: 248px;
+    background-color: #ebebeb;
+}
+
+.recom-bd ul li p {
+    margin-top: 22px;
+    margin-left: 20px;
+    color: #333333;
+    font-size: 16px;
+}
+
+.recom-bd ul li h2 {
+    display: inline;
+    background-color: #00a0e8;
+    margin-left: 7px;
+    font-size: 19px;
+    color: #ffffff;
+}
+
+.recom-bd ul li h5 {
+    font-size: 12px;
+    margin-left: 20px;
+    color: #666666;
+}
+
+.recom-bd ul li span img {
+    position: absolute;
+    right: 34px;
+    top: 25px;
+}
+
+/* 猜你喜欢模块 */
+.cainixihuan {
+    padding: 0;
+    height: 60px;
+}
+
+.cainixihuan h3 {
+    float: left;
+    color: #333333;
+    font-size: 18px;
+    padding-top: 30px;
+}
+
+.cainixihuan span {
+    float: right;
+    color: #666666;
+    margin-top: 36px;
+    font-size: 12px;
+}
+
+.guess-you-like {
+    height: 233px;
+    border: 1px solid #ededed;
+}
+
+.guess-you-like ul {
+    width: 1200px;
+}
+
+.guess-you-like ul li {
+    width: 200px;
+    height: 233px;
+    float: left;
+    text-align: center;
+
+}
+
+.guess-you-like ul li i {
+    display: inline-block;
+    height: 150px;
+    width: 200px;
+    text-align: center;
+    line-height: 150px;
+}
+
+.guess-you-like ul li p {
+    font-size: 12px;
+    color: 666666;
+}
+
+.guess-you-like ul li h3 {
+    color: red;
+    font-size: 18px;
+}
+
+/* 传智播客大盒子 */
+.fun-container {
+    margin-top: 30px;
+    height: 434px;
+}
+
+.fun h3 {
+    font-size: 18px;
+    color: #333333;
+    margin-bottom: 8px;
+}
+
+/* 内容容器 */
+.fun-content {
+    height: 407px;
+}
+
+.fun-box1 {
+    float: left;
+    position: relative;
+    width: 404px;
+    height: 405px;
+    background-color: #b8bddd;
+
+}
+
+.fun-box1-img {
+    position: absolute;
+    right: 54px;
+    bottom: 31px;
+    width: 225px;
+    height: 262px;
+    background-color: #fb0000;
+    background: url(../images/fun-images-one.png) no-repeat;
+}
+
+.fun-box1 h3 {
+    padding-top: 24px;
+    margin-left: 22px;
+}
+
+.fun-box1 p {
+    color: #3b468d;
+    font-size: 18px;
+}
+
+.maxbox {
+    float: left;
+    width: 235px;
+    height: 405px;
+}
+
+.fun-box2 {
+    position: relative;
+    border-bottom: 1px solid #ededed;
+    float: left;
+    width: 235px;
+    height: 250px;
+}
+
+.fun-box2 h3 {
+    color: #333333;
+    height: 40px;
+    font-size: 14px;
+    line-height: 40px;
+    text-align: center;
+}
+
+.fun-box2-images {
+    position: absolute;
+    right: 0;
+    bottom: 15px;
+    width: 135px;
+    height: 163px;
+    background-color: pink;
+    background: url(../images/fun-images-two.png);
+}
+
+.fun-box2-ziti {
+    margin-top: 68px;
+    margin-left: 8px;
+}
+
+.fun-box2-ziti h4 {
+    color: #333333;
+    font-size: 16px;
+}
+
+.fun-box3 {
+    position: relative;
+    float: left;
+    height: 160px;
+    width: 235px;
+}
+
+.fun-box3 i {
+    position: absolute;
+    display: inline-block;
+    width: 125px;
+    height: 146px;
+    bottom: 0;
+    right: 0;
+    background: url(../images/fun-therr-box.png) no-repeat;
+}
+
+.font-box3 {
+    margin-top: 50px;
+    margin-left: 8px;
+}
+
+.font-box3 h3 {
+    height: 40px;
+    line-height: 40px;
+    font-size: 16px;
+    color: #333333;
+}
+
+.font-box3 p {
+    font-size: 12px;
+    color: #333333;
+}
+
+.maxbox2 {
+    float: left;
+    margin-left: -1px;
+    height: 405px;
+    width: 405px;
+    background-color: #f7f7f7;
+}
+
+.maxbox2 h3 {
+    height: 40px;
+    line-height: 40px;
+    text-align: center;
+}
+
+.fun-box4 {
+    position: relative;
+    border-bottom: 1px solid #ededed;
+    height: 207px;
+
+}
+
+.fun-box4-img {
+    position: absolute;
+    bottom: 11px;
+    right: 0;
+    width: 205px;
+    height: 162px;
+    background: url(../images/fun-box4.png)no-repeat;
+}
+
+.fun-box4-font {
+    position: absolute;
+    top: 73px;
+    left: 53px;
+}
+
+.fun-box4-font p {
+    color: #333333;
+    font-size: 12px;
+}
+
+.maxbox3 {
+    width: 407px;
+    height: 160px;
+
+}
+
+.fun-box5 {
+    box-sizing: border-box;
+    position: relative;
+    border-right: 1px solid #ededed;
+    float: left;
+    height: 160px;
+    width: 203px;
+
+
+}
+
+.fun-box5-img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    float: left;
+    width: 114px;
+    height: 132px;
+    background-color: purple;
+    background: url(../images/box5-img.png) no-repeat;
+}
+
+.fun-box6-img {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    float: left;
+    background: url(../images/box-6-1.png);
+    width: 120px;
+    height: 137px;
+}
+
+.fun-box6 {
+    position: relative;
+    /* background-color: red; */
+    float: left;
+    height: 160px;
+    width: 203px;
+}
+
+.fun-box5-font {
+    margin-top: 50px;
+    margin-left: 12px;
+    font-size: 12px;
+
+
+}
+
+.fun-box5-font {
+    font-size: 12px;
+    color: #333333;
+}
+
+.fun-box6-font p {
+    font-size: 12px;
+    color: #333333;
+}
+
+.fun-box6-font {
+    margin-top: 50px;
+    margin-left: 21px;
+}
+
+.fun-box7 {
+    float: left;
+    width: 157px;
+    height: 405px;
+    background-color: purple;
+    background: url(../images/box7-img.png) no-repeat;
+}
+
+/* 家电模块 */
+.appliance-section {
+    height: 360px;
+}
+
+.appliance-section_title {
+    margin-top: 25px;
+    height: 30px;
+    border-bottom: 2px solid red;
+}
+
+.appliance-section_title h3 {
+    float: left;
+    margin-right: 490px;
+    display: inline;
+    color: #c81623;
+    font-size: 16px;
+}
+
+.appliance-section_title ul li {
+    float: left;
+    line-height: 30px;
+}
+
+.appliance-section_title ul li span {
+    margin-left: 16px;
+    margin-right: 14px;
+}
+
+
+
+.appliance-section-box1 {
+    text-align: center;
+    float: left;
+    width: 209px;
+    height: 360px;
+}
+
+.appliance-section-box1 ul {
+    margin-left: 13px;
+}
+
+.appliance-section-box1 ul li {
+    float: left;
+    margin-right: 10px;
+    height: 34px;
+    line-height: 34px;
+    text-align: center;
+    width: 87px;
+    border-bottom: 1px solid #ccc;
+}
+
+.appliance-section-box1-img {
+    width: 152px;
+    height: 196px;
+}
+
+.appliance-section-box1-img {
+    margin-left: 30px;
+    padding-top: 160px;
+}
+
+
+.appliance-section-box2 {
+    float: left;
+    width: 329px;
+    height: 360px;
+    background-color: #aed6d8;
+}
+
+.appliance-section-box2 p {
+    margin-left: 31px;
+    font-size: 18px;
+    color: #066c7d;
+}
+
+.appliance-section-box2 img {
+    margin-left: 50px;
+    margin-top: 34px;
+}
+
+.appliance-section-box3 {
+    float: left;
+    width: 220px;
+    height: 360px;
+    border-right: 1px solid #ededed;
+}
+
+.appliance-section-box3-t {
+    position: relative;
+    border-bottom: 1px solid #ededed;
+    height: 180px;
+    width: 220px;
+}
+
+.appliance-section-box3-t-font {
+    padding-top: 25px;
+    margin-left: 19px;
+}
+
+.appliance-section-box3-t-img {
+    position: absolute;
+    width: 139px;
+    height: 85px;
+    bottom: 0;
+    right: 0;
+    background: url(../images/appliance-section-box3-t-img.png) no-repeat;
+}
+
+.appliance-section-box3-b {
+    position: relative;
+    height: 180px;
+    width: 220px;
+}
+
+.appliance-section-box3-b-font {
+    padding-top: 25px;
+    margin-left: 19px;
+}
+
+.appliance-section-box3-b-img {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 155px;
+    height: 105px;
+    background: url(../images/appliance-section-box3-b-img.png);
+}
+
+.appliance-section-box4 {
+    float: left;
+    position: relative;
+    width: 221px;
+    height: 360px;
+    border-right: 1px solid #ededed;
+
+}
+
+.appliance-section-box4-font {
+    padding-top: 60px;
+    margin-left: 30px;
+}
+
+.appliance-section-box4-img {
+    position: absolute;
+    bottom: 53px;
+    left: 23px;
+    width: 175px;
+    height: 112px;
+    background: url(../images/appliance-section-box4-img.png);
+}
+
+.appliance-section-box5 {
+    float: left;
+    width: 218px;
+    height: 360px;
+
+}
+
+.appliance-section-box5-t {
+    position: relative;
+    border-bottom: 1px solid #ededed;
+    height: 180px;
+    width: 218px;
+}
+
+.appliance-section-box5-t-font {
+    position: absolute;
+    left: 17px;
+    top: 24px;
+}
+
+.appliance-section-box5-t-img {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 141px;
+    height: 91px;
+    background: url(../images/appliance-section-box5-t-img.png) no-repeat;
+}
+
+.appliance-section-box5-b {
+    position: relative;
+    height: 180px;
+    width: 218px;
+}
+
+.appliance-section-box5-b-font {
+    position: absolute;
+    z-index: 1;
+    left: 17px;
+    top: 24px;
+}
+
+.appliance-section-box5-b-img {
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    width: 124px;
+    height: 143px;
+    background: url(../images/appliance-section-box5-b-img.png) no-repeat;
+}
+
+.pingpainame {
+    margin-top: 20px;
+    margin-bottom: 30px;
+    height: 65px;
+    width: 1200px;
+    background-color: purple;
+    background: url(../images/pingpainame.png);
+
+}

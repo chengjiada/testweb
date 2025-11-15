@@ -1,0 +1,168 @@
+.w {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    position: relative;
+    width: 1200px;
+    height: 82px;
+    border-bottom: 2px solid red;
+}
+
+.register_logo {
+
+    position: absolute;
+    top: 16px;
+    bottom: 2px;
+    width: 180px;
+    height: 61px;
+}
+
+.registerarea {
+    margin-top: 21px;
+    height: 520px;
+    border: 1px solid #ededed;
+
+}
+
+.registerarea h3 {
+    line-height: 41px;
+    color: #333333;
+    font-size: 18px;
+    font-weight: 400;
+    height: 41px;
+    background-color: #ececec;
+}
+
+.registerarea p {
+    float: right;
+}
+
+.reg_form {
+    width: 600px;
+    height: 400px;
+    margin: 0 auto;
+    margin-top: 50px;
+}
+
+.reg_form ul li {
+    /* background-color: pink; */
+    margin-bottom: 20px;
+}
+
+.reg_form ul li label {
+    float: right;
+}
+
+.reg_form ul li input {
+    width: 240px;
+    height: 36px;
+    border: 1px solid #ededed;
+}
+
+.reg_form_box1 {
+    display: inline-block;
+    width: 105px;
+}
+
+
+
+.error {
+    color: red;
+}
+
+.success {
+    color: #40b83f;
+}
+
+.success_ico,
+.error_ico {
+    display: inline-block;
+    vertical-align: middle;
+    width: 20px;
+    height: 20px;
+    background: url(../images/zhengque_fuhao_03.jpg) no-repeat;
+}
+
+.zhengque {
+    color: yellowgreen;
+}
+
+.error_ico {
+
+    background: url(../images/error_ico_03.jpg);
+
+
+}
+
+
+.reg_form em {
+    display: inline-block;
+    color: #fff;
+    font-size: 12px;
+    line-height: 13px;
+    width: 34px;
+    height: 13px;
+    text-align: center;
+}
+
+.sefa {
+    margin-left: 190px;
+}
+
+.ruo {
+    background-color: red;
+}
+
+.zhong {
+    background-color: peru;
+}
+
+.qiang {
+    background-color: yellowgreen;
+}
+
+.safe_font {
+    float: right;
+    width: 170px;
+}
+
+.anquang {
+    float: right;
+    width: 170px;
+
+}
+
+.xieyi {
+    margin-top: 44px;
+    width: 242px;
+    margin-left: 110px;
+}
+
+.xieyi_span1 {
+    font-size: 12px;
+    color: #4d4d4d;
+
+}
+
+.xieyi_span2 {
+    font-size: 12px;
+    color: #1ba1e6;
+}
+
+.button {
+    margin-top: 50px;
+    margin-left: 125px;
+    line-height: 34px;
+    color: #ffffff;
+    font-size: 14px;
+    width: 200px;
+    height: 34px;
+    background-color: #c81623;
+}
+
+.register_footer {
+    margin: 0 auto;
+    text-align: center;
+}

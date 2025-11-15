@@ -1,0 +1,336 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    position: relative;
+}
+
+.w {
+    width: 1200px;
+    margin: 0 auto;
+}
+
+/* 搜索栏 */
+.submit_search-bar {
+    position: absolute;
+    display: inline-block;
+    box-sizing: border-box;
+    right: 0;
+    top: 25px;
+    width: 426px;
+    height: 36px;
+    border: 2px solid #b1191a;
+}
+
+.submit_search-bar input {
+    float: left;
+    width: 342px;
+    height: 32px;
+}
+
+.submit_search-bar button {
+    float: right;
+    width: 80px;
+    height: 33px;
+    font-size: 16px;
+    background-color: #b1191a;
+}
+
+.title_h5 {
+    height: 35px;
+    font-size: 16px;
+    color: #666666;
+    font-weight: 400;
+}
+
+/* 内容盒子 */
+.submit-container {
+    height: 787px;
+    border: 1px solid #dddddd;
+
+}
+
+/* 信息模块 */
+.recipient-info {
+    border-bottom: 1px solid #dddddd;
+    height: 156px;
+
+}
+
+.recipient-info h5 {
+    margin: 0 auto;
+    width: 1090px;
+    padding-top: 40px;
+    height: 15px;
+    line-height: 15px;
+}
+
+.xinxi {
+    float: left;
+    font-size: 14px;
+    color: #333333;
+}
+
+.dizhi {
+    float: right;
+    font-size: 12px;
+    color: #1474af;
+}
+
+.recipient-info input {
+    margin-left: 70px;
+    margin-top: 20px;
+    width: 144px;
+    height: 30px;
+    border: 2px solid red;
+
+}
+
+.recipient-info em {
+    margin: 0 11px;
+}
+
+.recipient-info p {
+    margin-left: 70px;
+    margin-top: 20px;
+}
+
+.self-pickup-area {
+    margin: 0 auto;
+    height: 70px;
+    width: 1148px;
+    border-bottom: 1px solid #ededed;
+}
+
+.self-pickup-area button {
+    margin-top: 20px;
+    margin-left: 45px;
+    height: 30px;
+    width: 144px;
+    border: 1px solid #ededed;
+    font-size: 12px;
+    color: #666666;
+    background-color: #fff;
+}
+
+.self-pickup-area span {
+    margin-left: 11px;
+    font-size: 12px;
+    color: #666666;
+
+}
+
+/* 支付方式模块 */
+.payment-methods {
+    margin: 0 auto;
+    width: 1148px;
+    height: 105px;
+    border-bottom: 1px solid #ededed;
+}
+
+.payment-methods h5 {
+    margin-left: 50px;
+    height: 54px;
+    line-height: 54px;
+    font-size: 14px;
+    color: #333333;
+}
+
+
+
+.payment-methods ul {
+    margin-left: 54px;
+}
+
+.payment-methods ul li {
+    float: left;
+    height: 30px;
+    line-height: 30px;
+    width: 97px;
+    text-align: center;
+    border: 1px solid #ededed;
+}
+
+.payment-methods span {
+    margin-left: 26px;
+    font-size: 12px;
+    color: #666666;
+    line-height: 30px;
+}
+
+.delivery-list {
+    height: 332px;
+    width: 1148px;
+    border-bottom: 1px solid #ededed;
+}
+
+.delivery-list h5 {
+    margin-left: 50px;
+    height: 57px;
+    font-size: 14px;
+    line-height: 57px;
+    color: #333333;
+}
+
+.peisong_1 {
+    margin-left: 24px;
+    height: 100px;
+    width: 1148px;
+    background-color: #f4f4f4;
+
+}
+
+.delivery-list p {
+    padding-top: 20px;
+    margin-left: 26px;
+    font-weight: 700;
+    font-size: 12px;
+    color: #666666;
+}
+
+.delivery-list input {
+    margin-left: 44px;
+    margin-top: 14px;
+    height: 30px;
+    width: 144px;
+    border: 2px solid red;
+}
+
+.peisong_1 span {
+    margin-left: 50px;
+    font-size: 12px;
+    line-height: 30px;
+    color: #666666;
+}
+
+
+.peisong_2 {
+    width: 1148px;
+    height: 152px;
+    margin-left: 26px;
+    background-color: #feedef;
+}
+
+.Apple_iPhone-img {
+    float: left;
+    width: 80px;
+    height: 80px;
+    margin-left: 45px;
+    padding-top: 20px;
+}
+
+.peisong_2 span {
+    display: inline-block;
+    font-size: 12px;
+    color: #666666;
+}
+
+.peisong_2-5399 {
+    color: #b1191a;
+}
+
+
+
+
+.qitian {
+    color: red;
+    margin-top: 22px;
+}
+
+.invoice-info {
+    height: 120px;
+}
+
+.invoice-info h5 {
+    font-size: 14px;
+    color: #333333;
+    margin-top: 20px;
+    margin-left: 50px;
+}
+
+.invoice-info span {
+
+    margin-left: 70px;
+    margin-right: 20px;
+}
+
+.invoice-info ul {
+    display: inline-block;
+}
+
+.invoice-info ul li {
+    font-size: 12px;
+    float: left;
+    margin-right: 30px;
+}
+
+.invoice-info h6 {
+    margin-top: 20px;
+    margin-left: 50px;
+    font-size: 14px;
+    color: #333333;
+}
+
+.discount-usage {
+    /* 容器高度由内容自然撑开，与截图中的48px整体高度匹配 */
+    font-family: SimSun, serif;
+    font-size: 12px;
+    line-height: 18px;
+    /* 行高18px */
+    color: #666666;
+}
+
+.left-text {
+    text-align: left;
+}
+
+.right-text {
+    text-align: right;
+}
+
+.order-amount {
+    width: 1200px;
+    height: 74px;
+    background-color: #f4f4f4;
+}
+
+.order-amount h3 {
+    padding-top: 20px;
+    font-size: 18px;
+}
+
+.order-amount-span1 {
+    margin-left: 1007px;
+    font-size: 12px;
+    color: #666666;
+}
+
+.order-amount-span2 {
+    margin-left: 30px;
+    font-size: 18px;
+    color: #b1191a;
+}
+
+.order-amount em {
+    margin-left: 732px;
+    font-size: 12px;
+    color: #999999;
+}
+
+.tijiao-button {
+    height: 100px;
+    width: 1200px;
+    background-color: pink;
+
+}
+
+.tijiao-button button {
+    float: right;
+    margin-top: 20px;
+    margin-right: 30px;
+    height: 46px;
+    width: 142px;
+    background-color: #b1191a;
+}
